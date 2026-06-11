@@ -4,6 +4,8 @@ Materials for my BSides Las Vegas 2025 talk on synthetic passwords — machine- 
 algorithmically-generated credentials — and how their statistical fingerprint
 differs from human-chosen passwords found in botnet and breach data.
 
+📺 **[Watch the talk on YouTube](https://www.youtube.com/watch?v=TgraR-1Q8Tc)**
+
 ## Contents
 
 - `writeup.docx` — the full talk paper / write-up
