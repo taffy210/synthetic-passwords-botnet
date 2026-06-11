@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
+# never commit raw password corpora
+*.txt
+pass*.txt
+synth*.txt
+justpw*.txt
+top5.txt

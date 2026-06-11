@@ -1,0 +1,5 @@
+pattern,count,percent
+alnum+special,600224,60.0224
+lowercase,333217,33.3217
+ends_with_year,6553,0.6553
+other,60006,6.0006

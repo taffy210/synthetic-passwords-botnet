@@ -1,0 +1,8 @@
+pattern,count,percent
+lowercase,4662348,42.3929
+digits,81701,0.7429
+ends_with_year,138086,1.2556
+alphanumeric,238226,2.1661
+alnum+special,4535361,41.2383
+keyboard/simple,17143,0.1559
+other,1325081,12.0484
